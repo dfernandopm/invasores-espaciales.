@@ -1,0 +1,6 @@
+{
+  "appId": "com.tunombre.invasoresespaciales",
+  "appName": "Invasores Espaciales",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
